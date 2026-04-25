@@ -6,8 +6,9 @@ from sqlalchemy import create_engine
 
        
 # CONFIG
-       
-API_KEY = "086d65145fmsh822c86477c34c7bp1bd3aejsn7967f06918f5"
+      
+# API_KEY = "086d65145fmsh822c86477c34c7bp1bd3aejsn7967f06918f5"
+API_KEY = "5147efa9cdmsh863d363d3f735b4p1d3a9ajsn03255a7dddbd"
 BASE_URL = "https://cricbuzz-cricket.p.rapidapi.com"
 
 HEADERS = {
